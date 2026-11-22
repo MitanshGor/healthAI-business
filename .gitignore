@@ -1,22 +1,54 @@
-#
-# Node/Next/Vercel
+# Dependencies
 node_modules/
+.pnpm-store/
+
+# Next.js / build
 .next/
-.out/
-.vercel/
-.DS_Store
-.env*
-*.log
-coverage/
-.dist/
+out/
 build/
+dist/
 .cache/
-**/*.local
-# Editor
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*credentials*.json
+*service-account*.json
+secrets/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Deploy
+.vercel
+.netlify
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# OS / editor
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
 .vscode/
 .idea/
-# Misc
-*.tsbuildinfo
-pnpm-lock.yaml
-package-lock.json
+*.swp
+*.swo
+*~
 
+# Local
+*.local
+.tmp/
+temp/
+tmp/

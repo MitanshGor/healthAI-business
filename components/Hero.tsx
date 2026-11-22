@@ -17,8 +17,9 @@ const Hero: React.FC = () => {
     <section id="home" className="min-h-screen gradient-bg flex items-center relative overflow-hidden pt-24 md:pt-28">
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow"></div>
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-health-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse-slow" style={{ animationDelay: '1s' }}></div>
+        <div className="absolute top-0 -left-4 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+        <div className="absolute top-0 -right-4 w-72 h-72 bg-yellow-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+        <div className="absolute -bottom-8 left-20 w-72 h-72 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
       </div>
 
       <div className="container-max relative z-10">
@@ -128,9 +129,9 @@ const Hero: React.FC = () => {
               {impactMetrics.map((metric, index) => {
                 const Icon = metric.icon;
                 return (
-                  <div key={metric.label} className="bg-white/80 backdrop-blur-sm rounded-lg p-4 border border-gray-200">
+                  <div key={metric.label} className="glass-card p-4 rounded-xl hover:scale-105 transition-transform duration-300">
                     <div className="flex items-center space-x-3 mb-2">
-                      <div className="w-8 h-8 bg-gradient-to-br from-primary-500 to-health-500 rounded-lg flex items-center justify-center">
+                      <div className="w-8 h-8 bg-gradient-to-br from-primary-500 to-health-500 rounded-lg flex items-center justify-center shadow-md">
                         <Icon className="w-4 h-4 text-white" />
                       </div>
                       <div className="text-2xl font-bold text-gray-900">{metric.value}</div>
@@ -178,7 +179,7 @@ const Hero: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="relative"
           >
-            <div className="relative bg-white rounded-2xl shadow-2xl p-4 border border-gray-200">
+            <div className="relative glass-panel rounded-2xl p-4 border border-white/40">
               {/* Demo Header */}
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center space-x-3">

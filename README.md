@@ -184,13 +184,11 @@ app/
 ### Subscription Tiers
 1. **Free Tier**: Basic health tracking and insights
 2. **Premium**: $9.99/month - Advanced AI coaching and personalized plans
-3. **Pro**: $19.99/month - Family plans and advanced analytics
-4. **Enterprise**: Custom pricing for corporate wellness programs
+3. **Pro**: $19.99/month - Advanced analytics
 
 ### Additional Revenue Streams
 - **Data Analytics**: Aggregated, anonymized health insights for research
 - **API Access**: Third-party integrations and partnerships
-- **Hardware Sales**: Proprietary health monitoring devices
 - **Certification Programs**: Fitness professional training and certification
 
 ## 🎯 Target Markets
@@ -201,7 +199,6 @@ app/
 - **Busy professionals** seeking efficient fitness solutions
 
 ### Secondary Markets
-- **Corporate wellness programs**
 - **Healthcare providers** and clinics
 - **Fitness professionals** and trainers
 - **Insurance companies** for wellness programs
@@ -218,7 +215,6 @@ app/
 - Scale user acquisition
 - Launch premium features
 - Expand device integrations
-- Build enterprise partnerships
 
 ### Phase 3: Market Leadership (Months 19-36)
 - International expansion

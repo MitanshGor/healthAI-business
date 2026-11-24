@@ -31,7 +31,7 @@ const Market: React.FC = () => {
       color: 'from-blue-500 to-cyan-500',
     },
     {
-      name: 'Healthcare Enterprises',
+      name: 'Healthcare Providers',
       market: '$20B+',
       share: '30%',
       description: 'Large healthcare systems and hospitals',

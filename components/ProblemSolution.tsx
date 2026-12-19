@@ -6,63 +6,12 @@ import { AlertTriangle, Heart, Brain, Target, Zap, CheckCircle, TrendingUp, User
 import Card from './ui/Card';
 
 const ProblemSolution: React.FC = () => {
-  const problems = [
-    {
-      icon: AlertTriangle,
-      title: 'Data Overload, Zero Insights',
-      description: 'Raw numbers. No meaning. No action.',
-      impact: '85% abandon apps in 3 months',
-      color: 'from-red-500 to-pink-500',
-      stats: '73% confused by health data',
-    },
-    {
-      icon: Clock,
-      title: 'No Time for Health Planning',
-      description: 'Too busy. No planning. No results.',
-      impact: 'Only 23% stick to goals',
-      color: 'from-orange-500 to-red-500',
-      stats: '67% cite "no time" as barrier',
-    },
-    {
-      icon: BarChart3,
-      title: 'Generic Advice for Everyone',
-      description: 'Same advice. Different people. Wrong approach.',
-      impact: '40% lower engagement rates',
-      color: 'from-yellow-500 to-orange-500',
-      stats: '91% want personalized advice',
-    },
-    {
-      icon: Smartphone,
-      title: 'Health Data Scattered Everywhere',
-      description: 'Multiple apps. No connection. Incomplete picture.',
-      impact: 'Miss critical health patterns',
-      color: 'from-blue-500 to-cyan-500',
-      stats: '78% use 3+ different apps',
-    },
-    {
-      icon: Heart,
-      title: 'No Real-Time Health Guidance',
-      description: 'Work out when tired. Rest when ready. Wrong timing.',
-      impact: 'Injuries. Suboptimal results.',
-      color: 'from-purple-500 to-pink-500',
-      stats: '62% injuries from poor timing',
-    },
-    {
-      icon: Users,
-      title: 'No Accountability. No Motivation.',
-      description: 'Lose motivation. Fail habits. No results.',
-      impact: 'Only 8% achieve resolutions',
-      color: 'from-green-500 to-emerald-500',
-      stats: '92% need external motivation',
-    },
-  ];
-
   const solutions = [
     {
       icon: Brain,
       title: 'AI Health Intelligence',
       description: 'Raw data → Actionable insights. Immediately.',
-      benefit: '85% engagement vs 15% with raw data',
+      benefit: 'A plain-language answer instead of raw numbers',
       color: 'from-purple-500 to-pink-500',
       features: ['Smart recommendations', 'Natural insights', 'Context analysis'],
     },
@@ -70,7 +19,7 @@ const ProblemSolution: React.FC = () => {
       icon: Zap,
       title: 'Smart Timing',
       description: 'AI finds your perfect workout window.',
-      benefit: '40% better consistency & results',
+      benefit: 'Workouts that fit your calendar',
       color: 'from-blue-500 to-cyan-500',
       features: ['Smart scheduling', 'Calendar sync', 'Optimal timing'],
     },
@@ -78,23 +27,23 @@ const ProblemSolution: React.FC = () => {
       icon: Target,
       title: 'Personalized Everything',
       description: 'Tailored to YOU, not generic advice.',
-      benefit: '91% user satisfaction rate',
+      benefit: 'Plans built from your goals, history and equipment',
       color: 'from-green-500 to-emerald-500',
       features: ['Individual profiles', 'Dynamic goals', 'Personal coaching'],
     },
     {
       icon: Shield,
       title: 'One Health Platform',
-      description: 'All devices. One dashboard. Complete picture.',
-      benefit: '100% health visibility',
+      description: 'Apple Watch and iPhone data. One dashboard.',
+      benefit: 'Your Apple Health data in one view',
       color: 'from-indigo-500 to-blue-500',
-      features: ['Multi-device sync', 'Complete analytics', 'Unified view'],
+      features: ['Apple Health sync', 'Complete analytics', 'Unified view'],
     },
     {
       icon: TrendingUp,
       title: 'Real-Time Guidance',
       description: 'Know when to push, rest, or adjust. Now.',
-      benefit: '62% fewer injuries',
+      benefit: 'Leaves out exercises that conflict with injuries you report',
       color: 'from-orange-500 to-red-500',
       features: ['Live monitoring', 'Instant tips', 'Recovery tracking'],
     },
@@ -102,40 +51,9 @@ const ProblemSolution: React.FC = () => {
       icon: CheckCircle,
       title: 'AI Coach 24/7',
       description: 'Motivation. Accountability. Results.',
-      benefit: '8x goal achievement',
+      benefit: 'Ask about your training whenever you need to',
       color: 'from-teal-500 to-cyan-500',
       features: ['Always available', 'Progress tracking', 'Motivation boost'],
-    },
-  ];
-
-  const impactMetrics = [
-    {
-      metric: '85%',
-      label: 'User Engagement',
-      description: 'vs 15% with traditional health apps',
-      icon: TrendingUp,
-      color: 'from-green-500 to-emerald-500',
-    },
-    {
-      metric: '40%',
-      label: 'Health Improvement',
-      description: 'average improvement in user outcomes',
-      icon: Heart,
-      color: 'from-red-500 to-pink-500',
-    },
-    {
-      metric: '91%',
-      label: 'User Satisfaction',
-      description: 'with personalized AI recommendations',
-      icon: CheckCircle,
-      color: 'from-blue-500 to-cyan-500',
-    },
-    {
-      metric: '8x',
-      label: 'Goal Achievement',
-      description: 'improvement in long-term success rates',
-      icon: Target,
-      color: 'from-purple-500 to-pink-500',
     },
   ];
 
@@ -394,41 +312,6 @@ const ProblemSolution: React.FC = () => {
             })}
           </div>
         </motion.div>
-
-        {/* Impact Metrics */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.8 }}
-          viewport={{ once: true }}
-          className="mb-16"
-        >
-          <h3 className="text-2xl font-bold text-gray-900 text-center mb-8">
-            Real Impact, Real Results
-          </h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {impactMetrics.map((metric, index) => {
-              const Icon = metric.icon;
-              return (
-                <Card key={metric.label} className="p-6 text-center">
-                  <div className={`w-16 h-16 bg-gradient-to-br ${metric.color} rounded-xl flex items-center justify-center mx-auto mb-4`}>
-                    <Icon className="w-8 h-8 text-white" />
-                  </div>
-                  <div className="text-3xl font-bold text-gray-900 mb-2">
-                    {metric.metric}
-                  </div>
-                  <div className="text-lg font-semibold text-gray-700 mb-2">
-                    {metric.label}
-                  </div>
-                  <div className="text-sm text-gray-600">
-                    {metric.description}
-                  </div>
-                </Card>
-              );
-            })}
-          </div>
-        </motion.div>
-
 
       </div>
     </section>

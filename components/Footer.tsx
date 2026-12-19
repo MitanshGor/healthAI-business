@@ -36,7 +36,6 @@ const Footer: React.FC = () => {
       { name: 'Terms of Service', href: '#' },
       { name: 'Cookie Policy', href: '#' },
       { name: 'GDPR', href: '#' },
-      { name: 'HIPAA', href: '#' },
     ],
   };
 

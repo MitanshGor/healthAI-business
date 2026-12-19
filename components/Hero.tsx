@@ -7,10 +7,10 @@ import Button from './ui/Button';
 
 const Hero: React.FC = () => {
   const impactMetrics = [
-    { label: 'Real-time Processing', value: '<100ms', icon: Zap, impact: 'Instant health insights' },
-    { label: 'User Engagement', value: '85%', icon: Users, impact: 'Daily active users' },
-    { label: 'Health Improvements', value: '40%', icon: Target, impact: 'Better sleep quality' },
-    { label: 'Market Validation', value: '$659B', icon: TrendingUp, impact: 'Addressable market' },
+    { label: 'AI Coach', value: 'Claude', icon: Zap, impact: 'Plans workouts and answers questions' },
+    { label: 'Personal Baseline', value: '28 days', icon: Users, impact: 'Readiness compared with your own history' },
+    { label: 'Muscle Recovery', value: '10 days', icon: Target, impact: 'Of logged training, muscle by muscle' },
+    { label: 'Data Source', value: 'HealthKit', icon: TrendingUp, impact: 'Apple Watch and iPhone' },
   ];
 
   return (
@@ -92,7 +92,7 @@ const Hero: React.FC = () => {
                 className="inline-flex items-center px-4 py-2 bg-red-100 text-red-700 rounded-full text-sm font-medium"
               >
                 <Heart className="w-4 h-4 mr-2" />
-                Real Impact • Real Usage • Real Results
+                Early-stage project • In active development
               </motion.div>
               
               <motion.h1
@@ -157,7 +157,7 @@ const Hero: React.FC = () => {
                 className="inline-flex items-center justify-center font-semibold rounded-lg transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 bg-gradient-to-r from-red-600 to-red-700 text-white hover:from-red-700 hover:to-red-800 shadow-lg hover:shadow-xl focus:ring-red-500 px-8 py-4 text-lg group"
               >
                 <Play className="w-5 h-5 mr-2" />
-                Try HealthPulse AI
+                View Early Prototype
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </a>
               <a 
@@ -172,7 +172,7 @@ const Hero: React.FC = () => {
             </motion.div>
           </motion.div>
 
-          {/* Right Content - Live Demo Preview */}
+          {/* Right Content - Example Preview */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
@@ -187,7 +187,7 @@ const Hero: React.FC = () => {
                   <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
                   <div className="w-3 h-3 bg-green-500 rounded-full"></div>
                 </div>
-                <div className="text-sm text-gray-500">Live Demo - Health Pulse AI</div>
+                <div className="text-sm text-gray-500">Example - sample data</div>
               </div>
 
               {/* Demo Content */}
@@ -215,7 +215,7 @@ const Hero: React.FC = () => {
                 <div className="bg-gradient-to-br from-primary-50 to-primary-100 p-3 rounded-lg">
                   <div className="flex items-center space-x-2 mb-2">
                     <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
-                    <span className="text-sm font-semibold text-primary-700">AI Insight Generated</span>
+                    <span className="text-sm font-semibold text-primary-700">Example AI insight</span>
                   </div>
                   <p className="text-sm text-primary-800">
                     "Your heart rate variability has improved 23% this week. Your recent evening walks are showing positive impact. 
@@ -228,32 +228,17 @@ const Hero: React.FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-r from-green-400/20 to-blue-400/20"></div>
                   <div className="text-center relative z-10">
                     <div className="text-lg font-bold text-gray-700 mb-1">Health Trend Analysis</div>
-                    <div className="text-sm text-gray-500">Real-time impact tracking</div>
+                    <div className="text-sm text-gray-500">Sample view</div>
                   </div>
                 </div>
               </div>
 
               {/* Demo Status */}
               <div className="mt-4 flex items-center justify-between text-xs text-gray-500">
-                <span>Live data from Apple Watch</span>
-                <span className="flex items-center">
-                  <div className="w-2 h-2 bg-green-500 rounded-full mr-1 animate-pulse"></div>
-                  Connected
-                </span>
+                <span>Illustration, not real user data</span>
               </div>
             </div>
 
-            {/* Floating Impact Badge */}
-            <motion.div
-              className="absolute -top-4 -right-4 bg-green-500 text-white rounded-lg shadow-lg p-3"
-              animate={{ y: [0, -5, 0] }}
-              transition={{ duration: 2, repeat: Infinity }}
-            >
-              <div className="text-center">
-                <div className="text-lg font-bold">40%</div>
-                <div className="text-xs">Health Improvement</div>
-              </div>
-            </motion.div>
           </motion.div>
         </div>
       </div>

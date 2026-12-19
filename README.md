@@ -5,11 +5,7 @@
 **HealthPulse AI** is a revolutionary AI-powered fitness platform that transforms raw health data into personalized, actionable workout plans. We're solving the critical problem of data overload in the fitness industry by providing intelligent, personalized guidance that actually works.
 
 ### 🎯 The Problem
-Ever feel lost looking at your health data, unsure how it translates into the right workout for you? Millions of people with health devices struggle to understand their data and get actionable guidance, leading to:
-- **85% app abandonment** within 3 months
-- **73% confusion** about health data meaning
-- **Only 23%** stick to their fitness goals
-- **40% lower engagement** with generic advice
+Ever feel lost looking at your health data, unsure how it translates into the right workout for you? Millions of people with health devices struggle to understand their data and get actionable guidance.
 
 ### 💡 Our Solution
 HealthPulse AI turns your data, schedule, and goals into a personalized workout plan — so you know exactly what to do today to feel stronger and healthier.
@@ -27,7 +23,6 @@ HealthPulse AI turns your data, schedule, and goals into a personalized workout 
 - **Smart Scheduling**: AI-optimized workout timing
 
 ### 🎯 Goal Achievement
-- **8x Goal Success Rate**: vs traditional fitness apps
 - **Progress Tracking**: Visual progress and motivation
 - **AI Coach 24/7**: Always available guidance and support
 
@@ -53,17 +48,17 @@ HealthPulse AI consists of three interconnected projects that work together to d
 
 ### 2. 🎯 **Main Application** (HealthPulse AI Dashboard)
 - **Purpose**: Core user-facing application
-- **Tech Stack**: Next.js, TypeScript, Supabase, AI integration
+- **Tech Stack**: Next.js, TypeScript, Tailwind CSS
 - **Features**:
   - User dashboard and health metrics
   - AI workout planner and scheduler
   - Health insights and progress tracking
   - Integration with wearable devices
-- **Live Demo**: [Try HealthPulse AI App](https://v0-health-and-fitness.vercel.app/dashboard)
+- **Live Demo**: [Early prototype, sample data](https://v0-health-and-fitness.vercel.app/dashboard)
 
 ### 3. 🔧 **Backend Services** (Health Plus AI Server)
 - **Purpose**: API services and data processing
-- **Tech Stack**: Node.js, Express, Supabase, AI models
+- **Tech Stack**: Node.js, Express, MongoDB Atlas, Claude
 - **Features**:
   - RESTful APIs for health data
   - AI model integration and processing
@@ -150,13 +145,7 @@ app/
 - **Deployment**: Vercel
 - **Database**: Supabase (PostgreSQL)
 
-## 📈 Business Metrics
-
-### User Engagement
-- **85% Daily Active Users** (vs 15% industry average)
-- **40% Health Improvement** in user outcomes
-- **91% User Satisfaction** with AI recommendations
-- **8x Goal Achievement** improvement
+## 📈 Market
 
 ### Market Validation
 - **$659B Addressable Market** in fitness and wellness
@@ -173,8 +162,9 @@ app/
 - Garmin
 - Samsung Health
 
-### AI & Technology Partners
-- OpenAI GPT models
+### AI & Technology
+- Claude (Anthropic) for the workout planner and coach chat
+- Local Qwen3 models through Ollama
 - Custom AI algorithms
 - Real-time data processing
 - Predictive analytics
@@ -226,7 +216,7 @@ app/
 
 ## 🔗 Quick Links
 
-- **🚀 Live App**: [HealthPulse AI Dashboard](https://v0-health-and-fitness.vercel.app/dashboard)
+- **🧪 Early prototype (sample data)**: [HealthPulse AI Dashboard](https://v0-health-and-fitness.vercel.app/dashboard)
 - **🏠 Business Website**: [Live Business Site](https://health-pulse-ai-business.vercel.app)
 - **📁 GitHub Repository**: [healthAI-business](https://github.com/MitanshGor/healthAI-business)
 

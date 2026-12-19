@@ -10,27 +10,27 @@ const HowItWorks: React.FC = () => {
     {
       step: '01',
       title: 'Data Collection',
-      description: 'Gather health data from all your devices.',
-      technical: 'HealthKit • Real-time • Multi-device',
-      impact: '99.9% uptime',
+      description: 'Read Apple Watch and iPhone data through Apple Health.',
+      technical: 'HealthKit • Swift • Node.js',
+      impact: 'Sleep, heart rate, HRV and workouts in one place',
       icon: Smartphone,
       color: 'from-blue-500 to-cyan-500',
     },
     {
       step: '02',
       title: 'AI Processing',
-      description: 'AI transforms data into smart insights.',
-      technical: 'LangGraph • RAG • GPT-4',
-      impact: '85% engagement',
+      description: 'Code computes your readiness and training load. Claude plans from those numbers.',
+      technical: 'Claude • Tool use • RAG',
+      impact: 'Readiness compared with your own last 28 days',
       icon: Brain,
       color: 'from-green-500 to-emerald-500',
     },
     {
       step: '03',
       title: 'Smart Actions',
-      description: 'Get personalized recommendations instantly.',
-      technical: 'React Native • Real-time • AI coaching',
-      impact: '40% improvement',
+      description: 'Get today\'s workout and ask the coach questions.',
+      technical: 'Next.js • Streaming chat',
+      impact: 'A specific workout for today, with sets and reps',
       icon: Users,
       color: 'from-orange-500 to-red-500',
     },
@@ -39,22 +39,22 @@ const HowItWorks: React.FC = () => {
   const technicalStack = [
     {
       category: 'Frontend',
-      technologies: ['React Native', 'TypeScript', 'Tailwind CSS'],
+      technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'SwiftUI'],
       icon: Code,
     },
     {
       category: 'Backend',
-      technologies: ['Python Flask', 'Node.js', 'PostgreSQL'],
+      technologies: ['Node.js', 'Express', 'MongoDB Atlas'],
       icon: Database,
     },
     {
       category: 'AI/ML',
-      technologies: ['LangGraph', 'RAG Systems', 'GPT-4'],
+      technologies: ['Claude', 'RAG', 'Ollama', 'Qwen3'],
       icon: Brain,
     },
     {
-      category: 'Infrastructure',
-      technologies: ['Kubernetes', 'Docker', 'AWS', 'HIPAA'],
+      category: 'Data & Tooling',
+      technologies: ['HealthKit', 'Docker'],
       icon: Shield,
     },
   ];
@@ -177,7 +177,7 @@ const HowItWorks: React.FC = () => {
 
                     {/* Impact */}
                     <div className="bg-green-50 border border-green-200 rounded-lg p-2">
-                      <h4 className="text-sm font-semibold text-green-700 mb-1">Impact:</h4>
+                      <h4 className="text-sm font-semibold text-green-700 mb-1">What you get:</h4>
                       <p className="text-xs text-green-600">{step.impact}</p>
                     </div>
                   </Card>
@@ -225,50 +225,6 @@ const HowItWorks: React.FC = () => {
           </div>
         </motion.div>
 
-        {/* Success Metrics */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.6 }}
-          viewport={{ once: true }}
-        >
-          <div className="bg-gradient-to-r from-primary-50 to-health-50 rounded-2xl p-4">
-            <h3 className="text-2xl font-bold text-gray-900 text-center mb-6">
-              Success Metrics
-            </h3>
-            <div className="grid md:grid-cols-3 gap-6">
-              {[
-                {
-                  metric: '99.9%',
-                  label: 'Uptime',
-                  description: 'Continuous monitoring',
-                },
-                {
-                  metric: '<100ms',
-                  label: 'Response',
-                  description: 'Real-time insights',
-                },
-                {
-                  metric: '85%',
-                  label: 'Engagement',
-                  description: 'Daily AI usage',
-                },
-              ].map((item, index) => (
-                <div key={index} className="text-center">
-                  <div className="text-3xl font-bold text-primary-600 mb-2">
-                    {item.metric}
-                  </div>
-                  <div className="text-lg font-semibold text-gray-900 mb-1">
-                    {item.label}
-                  </div>
-                  <div className="text-sm text-gray-600">
-                    {item.description}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </motion.div>
       </div>
     </section>
   );

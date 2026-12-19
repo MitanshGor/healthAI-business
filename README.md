@@ -18,20 +18,13 @@ HealthPulse AI turns your data, schedule, and goals into a personalized workout 
 - **Real-time Guidance**: Know when to push, rest, or adjust
 
 ### 📱 Unified Health Platform
-- **Multi-device Integration**: Apple Watch, Fitbit, Garmin, and more
+- **Apple Health Integration**: Apple Watch and iPhone data
 - **Complete Health Picture**: All data in one dashboard
 - **Smart Scheduling**: AI-optimized workout timing
 
 ### 🎯 Goal Achievement
 - **Progress Tracking**: Visual progress and motivation
 - **AI Coach 24/7**: Always available guidance and support
-
-## 📊 Market Opportunity
-
-- **Market Size**: $659B addressable market
-- **Target Users**: 500M+ health device owners worldwide
-- **Growth Rate**: 25% annual growth in fitness tech
-- **Competitive Advantage**: First-mover in AI-powered fitness guidance
 
 ## 🔗 Integrated Project Ecosystem
 
@@ -145,22 +138,10 @@ app/
 - **Deployment**: Vercel
 - **Database**: Supabase (PostgreSQL)
 
-## 📈 Market
+## 🤝 Integrations
 
-### Market Validation
-- **$659B Addressable Market** in fitness and wellness
-- **500M+ Potential Users** with health devices
-- **25% Annual Growth** in fitness technology
-- **First-mover Advantage** in AI-powered fitness
-
-## 🤝 Partnerships & Integrations
-
-### Health Device Partners
-- Apple Health
-- Google Fit
-- Fitbit
-- Garmin
-- Samsung Health
+### Health Data
+- Apple Health (Apple Watch and iPhone)
 
 ### AI & Technology
 - Claude (Anthropic) for the workout planner and coach chat

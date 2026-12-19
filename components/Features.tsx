@@ -42,8 +42,8 @@ const Features: React.FC = () => {
     },
     {
       icon: Heart,
-      title: 'Real-Time Health Metrics',
-      description: 'Live streaming data of heart rate trends, energy levels, recovery scores, step counts, and calories with real-time analytics.',
+      title: 'Health Metrics',
+      description: 'Heart rate trends, recovery, step counts and calories from your synced Apple Health data.',
       color: 'from-red-500 to-pink-500',
     },
     {
@@ -70,7 +70,7 @@ const Features: React.FC = () => {
     {
       icon: Apple,
       title: 'Device Integrations',
-      description: 'Connect Apple Watch, fitness trackers, and health apps for comprehensive data tracking and synchronization.',
+      description: 'Apple Watch and iPhone data, synced through Apple Health.',
       color: 'from-green-500 to-teal-500',
     },
     {

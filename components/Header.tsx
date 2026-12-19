@@ -20,12 +20,12 @@ const Header: React.FC = () => {
 
   const navItems = [
     { name: 'Home', href: '#home' },
-    { name: 'Video Intro', href: '#video-intro' },
+    { name: 'Video', href: '#video-intro' },
     { name: 'Problem & Solution', href: '#problem-solution' },
-    { name: 'Why We\'re Best', href: '#competitive-advantage' },
+    { name: 'Difference', href: '#competitive-advantage' },
     { name: 'How It Works', href: '#how-it-works' },
     { name: 'Features', href: '#features' },
-    { name: 'Market', href: '#market' },
+    { name: 'Audience', href: '#market' },
     { name: 'Contact', href: '#contact' },
   ];
 

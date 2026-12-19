@@ -32,7 +32,7 @@ const VideoIntro: React.FC = () => {
             <span className="gradient-text">Business Vision</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Watch our 2-minute business introduction to understand how HealthPulse AI is revolutionizing the fitness industry and creating value for users worldwide.
+            Watch our 2-minute business introduction to understand how HealthPulse AI turns health data into a daily training decision.
           </p>
         </motion.div>
 
